@@ -2,20 +2,17 @@ Welcome to the LocalDataBase wiki!
 
 var db:LocalDataBase = new LocalDataBase("MyDB.db");
 
-db.createTable(User)
-//.callHere(this, "viewStack")
-  .createTable(Post)
-//.callHere(this, "viewStack")
-	.insertOrReplace(personal, this, "personalInsertedTest")
-	//.insert(personal, this, "personalInsertedTest")
-		.dropTable(Post, this, "dropPostTableTest")
-		.deleteData(delUser)
-		.selectWithCondition(User, "ID = 3", this, "selectWithConditionTest")
-			.update(userUpdate, this, "userUpdateTest")
-			.getTable(User, this, "receiveUsersTest")
-			.callHere(this, "afterAll")
-				.getLastId(User, this, "getLastIdTest")
-				.clearTable(User, this, "clearTableTest");
+`db.createTable(User)`
+  `.createTable(Post)`
+	`.insertOrReplace(personal, this, "personalInsertedTest")`
+		`.dropTable(Post, this, "dropPostTableTest")`
+		`.deleteData(delUser)`
+		`.selectWithCondition(User, "ID = 3", this, "selectWithConditionTest")`
+			`.update(userUpdate, this, "userUpdateTest")`
+			`.getTable(User, this, "receiveUsersTest")`
+			`.callHere(this, "afterAll")`
+				`.getLastId(User, this, "getLastIdTest")`
+				`.clearTable(User, this, "clearTableTest");`
 
 Concepts for LocalDataBase:
 1. For each instance of the class must be a single FIFO queue of SQL commands;
